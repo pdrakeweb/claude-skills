@@ -1,0 +1,8 @@
+Processor in group exposes the following power management capabilities:
+Maximum performance percentage: abc
+----
+Prozessor 3 Gruppe 0
+Maximale Leistung: 120
+----
+garbage line with no structure
+----

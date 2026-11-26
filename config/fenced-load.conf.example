@@ -1,0 +1,17 @@
+# fenced-load per-machine config.
+# Copy to ~/.config/fenced-load/fenced-load.conf (or point FENCED_LOAD_CONFIG at it).
+# Each key can also be overridden by an env var: FENCED_LOAD_POOL, FENCED_LOAD_RESERVED, FENCED_LOAD_FALLBACK.
+# CPU lists use logical CPU numbers: "16-23", "0-3,8,10-11".
+#
+# Reference machine: AMD Threadripper PRO 5945WX (12C/24T), Windows 11.
+# CPUs 0-15 are kept for interactive use and two desktop streams.
+
+# CPUs load runs may use. The fence is the lowest-ranked physical core inside this pool.
+POOL=16-23
+
+# CPUs load runs must never use, even if the weakest core is here.
+RESERVED=0-15
+
+# Used when the core ranking cannot be read (no event log / sysfs data, malformed text).
+# Pick a pair you know is weak. On the reference machine 18-19 ranks lowest in the pool (131).
+FALLBACK=18-19

@@ -1,0 +1,460 @@
+Processor 23 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 141
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 22 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 141
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 21 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 20 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 18 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 131
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 17 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 138
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 16 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 138
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 15 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 134
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 14 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 134
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 13 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 12 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 11 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 111
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 10 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 111
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 9 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 121
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 8 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 121
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 7 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 118
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 6 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 118
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 5 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 114
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 4 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 114
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 3 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 128
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 2 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 128
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 1 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 124
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 0 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 124
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 23 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 141
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 22 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 141
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 21 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 20 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 18 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 131
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 17 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 138
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 16 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 138
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 15 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 134
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 14 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 134
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 13 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 12 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 144
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 11 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 111
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 10 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 111
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 9 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 121
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 8 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 121
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 7 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 118
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 6 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 118
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 5 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 114
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 4 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 114
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 3 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 128
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 2 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 128
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 1 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 124
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
+Processor 0 in group 0 exposes the following power management capabilities:
+
+Idle state type: ACPI Idle (C) States (2 state(s))
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Nominal Frequency (MHz): 4101
+Maximum performance percentage: 124
+Minimum performance percentage: 34
+Minimum throttle percentage: 10
+----
