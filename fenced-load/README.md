@@ -18,7 +18,8 @@ See [SKILL.md](SKILL.md) for the rule, configuration, gotchas (build daemons esc
 ## Install as a Claude Code skill
 
 ```bash
-git clone https://github.com/pdrakeweb/fenced-load ~/.claude/skills/fenced-load
+git clone https://github.com/pdrakeweb/claude-skills ~/src/claude-skills
+ln -s ~/src/claude-skills/fenced-load ~/.claude/skills/fenced-load
 mkdir -p ~/.config/fenced-load && cp ~/.claude/skills/fenced-load/config/fenced-load.conf.example ~/.config/fenced-load/fenced-load.conf   # then edit POOL / RESERVED / FALLBACK
 pwsh ~/.claude/skills/fenced-load/scripts/fence-verify.ps1     # Windows
 bash ~/.claude/skills/fenced-load/scripts/fence-verify.sh      # Linux
