@@ -1,0 +1,24 @@
+Processor 0 in group 0 exposes the following power management capabilities:
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Maximum performance percentage: 100
+Minimum performance percentage: 34
+----
+Processor 1 in group 0 exposes the following power management capabilities:
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Maximum performance percentage: 100
+Minimum performance percentage: 34
+----
+Processor 2 in group 0 exposes the following power management capabilities:
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Maximum performance percentage: 100
+Minimum performance percentage: 34
+----
+Processor 3 in group 0 exposes the following power management capabilities:
+
+Performance state type: ACPI Collaborative Processor Performance Control
+Maximum performance percentage: 100
+Minimum performance percentage: 34
+----

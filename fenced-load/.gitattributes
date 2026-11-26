@@ -1,0 +1,4 @@
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+tests/fixtures/*.txt text eol=lf
