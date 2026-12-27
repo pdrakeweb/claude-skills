@@ -22,6 +22,7 @@ Copy to `machines/<hostname>.md` (lowercase hostname). Keep real profiles privat
 
 - Reserved for people and streaming: CPUs 0-15.
 - Allowed pool for load and long background work: CPUs 16-23.
+- Emulators and VMs: only if this machine needs a fixed range, add a line `- Emulators: CPUs <first>-<last>`. It wins over the sizing in `SKILL.md` §1. Without it, Android's start script uses the allowed pool above.
 - `~/.config/fenced-load/fenced-load.conf`:
   ```ini
   POOL=16-23
