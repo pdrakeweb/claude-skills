@@ -27,7 +27,7 @@ If there's no profile, follow the defaults, tell the user once that there isn't 
 
 - **Need:** how many this job runs at once, plus those already running, anyone's, times the logical CPUs each uses when busy (4 for an Android phone emulator).
 - **Supply:** every logical CPU except the lowest-numbered ones, which always stay with people's apps: about a third, at least 4, but never more than half of a small machine. Hand out whole cores from the top down.
-- **More need than supply:** start fewer and run the jobs in turn, or say that it doesn't fit. Never overfill the range quietly. Never move or stop someone else's.
+- **More need than supply:** a job of one always starts, sharing the emulators' cores, and says it will be slow. A job of two runs them one after the other, unless the test needs both at once: then it may borrow the missing CPUs from people's share, highest-numbered first and still at low priority, and says which. A job of three or more starts fewer. Never overfill quietly. Never move or stop someone else's.
 - **Two at once only when the test is about two devices talking to each other.** Two OS versions can go one after the other.
 - For Android, `start-emulator.ps1` in the `android-app-development` skill does all of this. Start Android emulators with `-no-window` when the desktop is locked or streaming.
 
