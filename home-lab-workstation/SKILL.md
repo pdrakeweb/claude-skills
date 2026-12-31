@@ -15,13 +15,23 @@ If there's no profile, follow the defaults, tell the user once that there isn't 
 
 ## 1. CPU
 
-**Builds and ordinary test suites use every core.** Compiles, Gradle/Kotlin/cargo/`make -j` builds, unit and integration suites, packaging, linting: anything that just finishes sooner with more parallelism. Don't throttle it. A fast build that ends beats a slow one that lingers through someone's evening.
+**Builds and ordinary test suites use every core.** Compiles, Gradle/Kotlin/cargo/`make -j` builds, unit and integration suites, packaging, linting: anything that just finishes sooner with more parallelism. Don't limit its cores: a fast build that ends beats a slow one that lingers through someone's evening. Lower its priority instead.
+
+**Priorities, lowest first: builds, then emulators and VMs, then people's apps.** On Windows that is `Idle`, `BelowNormal`, `Normal`. **Why:** a test on an emulator waits on a clock, and a build doesn't. At equal priority a full build starves it. Read the priority back from the process that does the work: a build tool's daemon may have been started earlier, by someone else, at another one.
 
 **Deliberate load REQUIRES the `fenced-load` skill.** Busy-loops, `stress`, soak tests, fuzzers run as load, saturating benchmarks, "repeat this test N times under load" flake hunts, reproducing CI's limited cores: load the `fenced-load` skill and follow it. In short, load scripts start with `. <fenced-load>/scripts/fence-load.sh || exit 1`. That confines the run to the one physical core the CPU ranks lowest, outside the reserved range, and fails closed. Never hand-roll affinity masks or hard-code "the last core": on real CPUs the last core is often one of the most preferred.
 
-**Long-running background work** (indexers, crawlers, batch conversions, model downloads with decompression) belongs outside the reserved cores too: use the profile's allowed pool, or lower the priority (`Start-Process -Priority BelowNormal`, `nice -n 10`).
+**Long-running background work** (indexers, crawlers, batch conversions, model downloads with decompression) belongs outside the reserved cores too: use the profile's CPUs for background work, or lower the priority (`Start-Process -Priority BelowNormal`, `nice -n 10`).
 
-**Emulators and VMs** are fine, several at once, but stay outside the reserved range if they need limiting. Start Android emulators with `-no-window` when the desktop is locked or streaming.
+**Emulators and VMs** get cores sized from need and supply each time one starts, unless the profile names a range:
+
+- **Need:** how many this job runs at once, plus those already running, anyone's, times the logical CPUs each uses when busy (4 for an Android phone emulator).
+- **Supply:** every logical CPU except the lowest-numbered ones, which always stay with people's apps: about a third, at least 4, but never more than half of a small machine. Hand out whole cores from the top down.
+- **More need than supply:** a job of one always starts, sharing the emulators' cores, and says it will be slow. A job of two runs them one after the other, unless the test needs both at once: then it may borrow the missing CPUs from people's share, highest-numbered first and still at low priority, and says which. A job of three or more starts fewer. Never overfill quietly. Never move or stop someone else's.
+- **Two at once only when the test is about two devices talking to each other.** Two OS versions can go one after the other.
+- For Android, `start-emulator.ps1` in the `android-app-development` skill does all of this. Start Android emulators with `-no-window` when the desktop is locked or streaming.
+
+**More hardware comes last.** Measure who uses the CPU first: leftover emulators and builds at the wrong priority look like too few cores. On a machine people also use, a separate build machine beats more cores.
 
 ## 2. GPU
 
