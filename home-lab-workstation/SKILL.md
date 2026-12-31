@@ -21,7 +21,7 @@ If there's no profile, follow the defaults, tell the user once that there isn't 
 
 **Deliberate load REQUIRES the `fenced-load` skill.** Busy-loops, `stress`, soak tests, fuzzers run as load, saturating benchmarks, "repeat this test N times under load" flake hunts, reproducing CI's limited cores: load the `fenced-load` skill and follow it. In short, load scripts start with `. <fenced-load>/scripts/fence-load.sh || exit 1`. That confines the run to the one physical core the CPU ranks lowest, outside the reserved range, and fails closed. Never hand-roll affinity masks or hard-code "the last core": on real CPUs the last core is often one of the most preferred.
 
-**Long-running background work** (indexers, crawlers, batch conversions, model downloads with decompression) belongs outside the reserved cores too: use the profile's allowed pool, or lower the priority (`Start-Process -Priority BelowNormal`, `nice -n 10`).
+**Long-running background work** (indexers, crawlers, batch conversions, model downloads with decompression) belongs outside the reserved cores too: use the profile's CPUs for background work, or lower the priority (`Start-Process -Priority BelowNormal`, `nice -n 10`).
 
 **Emulators and VMs** get cores sized from need and supply each time one starts, unless the profile names a range:
 
